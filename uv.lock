@@ -661,7 +661,7 @@ wheels = [
 
 [[package]]
 name = "crewai-custom-tools"
-version = "0.32.3"
+version = "0.32.4"
 source = { editable = "." }
 dependencies = [
     { name = "beautifulsoup4" },
