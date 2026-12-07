@@ -4,6 +4,12 @@ All notable changes to the `crewai-custom-tools` project will be documented in t
 
 ---
 
+## [0.32.4] - 2026-12-07
+
+### Security
+
+- Rafraîchissement des dépendances (`uv lock --upgrade`) pour les avis publiés depuis 0.32.3.
+
 ## [0.32.3] - 2026-11-07 — Wikipedia joignable
 
 ### Fixed
