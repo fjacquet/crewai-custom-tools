@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:2d50582e-ae5a-4dba-adf8-d5c87dbe6a74",
+  "serialNumber": "urn:uuid:a3066c8b-38ea-435c-b7d5-45b73e092ecf",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-23T15:04:13.796391+00:00",
+    "timestamp": "2026-12-23T17:36:51.809163+00:00",
     "component": {
       "name": "crewai-custom-tools",
-      "version": "0.33.0",
+      "version": "0.33.1",
       "type": "library",
-      "bom-ref": "pkg:pypi/crewai-custom-tools@0.33.0",
+      "bom-ref": "pkg:pypi/crewai-custom-tools@0.33.1",
       "description": "Centralized, resilient tools for CrewAI multi-agent systems, usable without CrewAI",
       "licenses": [
         {
@@ -23,10 +23,10 @@
   "components": [
     {
       "name": "pydantic",
-      "version": "2.12.5",
+      "version": "2.14.4",
       "type": "library",
-      "purl": "pkg:pypi/pydantic@2.12.5",
-      "bom-ref": "pkg:pypi/pydantic@2.12.5"
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "bom-ref": "pkg:pypi/pydantic@2.14.4"
     },
     {
       "name": "requests",
@@ -58,10 +58,10 @@
     },
     {
       "name": "yfinance",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "type": "library",
-      "purl": "pkg:pypi/yfinance@1.8.0",
-      "bom-ref": "pkg:pypi/yfinance@1.8.0"
+      "purl": "pkg:pypi/yfinance@1.9.0",
+      "bom-ref": "pkg:pypi/yfinance@1.9.0"
     },
     {
       "name": "numpy",
@@ -86,10 +86,10 @@
     },
     {
       "name": "whodap",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "type": "library",
-      "purl": "pkg:pypi/whodap@0.2.1",
-      "bom-ref": "pkg:pypi/whodap@0.2.1"
+      "purl": "pkg:pypi/whodap@0.2.2",
+      "bom-ref": "pkg:pypi/whodap@0.2.2"
     },
     {
       "name": "feedparser",

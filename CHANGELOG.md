@@ -4,6 +4,15 @@ All notable changes to the `crewai-custom-tools` project will be documented in t
 
 ---
 
+## [0.33.1] - 2026-12-23 — Dépendances rafraîchies
+
+### Security
+
+- `pillow` 13.0.0 (GHSA-rr9w-vmjp-9cg9, Medium, sans version corrigée) sort de `uv.lock` :
+  CrewAI 1.15.54 ne l'installe plus par défaut. Un projet qui installe `pillow` par une autre
+  voie reste concerné.
+- Rafraîchissement de toutes les dépendances (`uv lock --upgrade`).
+
 ## [0.33.0] - 2026-12-23 — CrewAI facultatif
 
 ### Changed
