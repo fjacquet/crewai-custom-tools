@@ -1,6 +1,6 @@
 """Centralized CrewAI custom tools library."""
 
-__version__ = "0.33.1"
+__version__ = "0.33.2"
 
 # 1. Web Search & Scraping
 # 9. Core helpers (programmatic consumers)

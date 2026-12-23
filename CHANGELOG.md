@@ -4,6 +4,13 @@ All notable changes to the `crewai-custom-tools` project will be documented in t
 
 ---
 
+## [0.33.2] - 2026-12-23 — Exceptions chromadb retirées
+
+### Security
+
+- `osv-scanner.toml` supprimé : ses quatre exceptions chromadb avaient expiré le 2026-12-01 et ne
+  servaient plus, chromadb ayant quitté `uv.lock`. S’il y revient, ses avis feront échouer la CI.
+
 ## [0.33.1] - 2026-12-23 — Dépendances rafraîchies
 
 ### Security
