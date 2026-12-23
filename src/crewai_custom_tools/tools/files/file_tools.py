@@ -22,8 +22,9 @@ from __future__ import annotations
 import os
 from typing import Any
 
-from crewai.tools import BaseTool
 from pydantic import BaseModel, Field
+
+from crewai_custom_tools.core.base_tool import BaseTool
 
 
 class FileReadToolSchema(BaseModel):

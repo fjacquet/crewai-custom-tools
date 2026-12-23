@@ -4,14 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "crewai-custom-tools"
-version = "0.32.4"
-description = "Centralized, resilient tools for CrewAI multi-agent systems"
+version = "0.33.0"
+description = "Centralized, resilient tools for CrewAI multi-agent systems, usable without CrewAI"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
-    # Core multi-agent runtime
-    "crewai>=1.15.1",
     "pydantic>=2.0.0",
     "requests>=2.31.0",
     "httpx>=0.28.1",
@@ -35,7 +33,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# Un projet CrewAI déclare déjà crewai lui-même ; l'extra sert à une installation isolée.
+crewai = ["crewai>=1.15.1"]
+# Le serveur `crewai-custom-tools-mcp`. mcp arrivait jusqu'ici par crewai.
+mcp = ["mcp>=2.0"]
 dev = [
+    "crewai-custom-tools[crewai,mcp]",
     "pytest>=8.0.0",
     "pytest-mock>=3.15.1",
     "pytest-asyncio>=0.25.0",

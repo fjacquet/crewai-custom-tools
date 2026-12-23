@@ -10,10 +10,10 @@ import importlib
 import pkgutil
 
 import pytest
-from crewai.tools import BaseTool
 
 import crewai_custom_tools
 from crewai_custom_tools import mcp_server
+from crewai_custom_tools.core.base_tool import BaseTool
 
 
 def _iter_defined_tool_classes():

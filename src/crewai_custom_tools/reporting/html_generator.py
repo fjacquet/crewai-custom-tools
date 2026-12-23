@@ -6,11 +6,11 @@ from pathlib import Path
 from typing import Any
 
 from bs4 import BeautifulSoup
-from crewai.tools import BaseTool
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 from pydantic import BaseModel, Field, PrivateAttr
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.decorators import api_tool
 from crewai_custom_tools.core.results import ok
 

@@ -7,9 +7,9 @@ from typing import Optional
 
 import httpx
 import requests
-from crewai.tools import BaseTool
 from pydantic import BaseModel, Field, ValidationError
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.decorators import api_tool
 from crewai_custom_tools.core.keys import require_api_key
 from crewai_custom_tools.core.results import err, ok

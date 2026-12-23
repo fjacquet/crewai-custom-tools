@@ -1,8 +1,8 @@
 """Delegating email-search tool that routes to Hunter.io or Serper (reuses our tools)."""
 
-from crewai.tools import BaseTool
 from pydantic import BaseModel, Field
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.results import err
 from crewai_custom_tools.tools.osint.email_recon import HunterIOTool, SerperEmailSearchTool
 

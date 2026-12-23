@@ -4,13 +4,13 @@ import logging
 from datetime import UTC, datetime, timedelta, timezone
 
 import feedparser
-from crewai.tools import BaseTool
 
 # defusedxml guards against XXE / billion-laughs attacks in untrusted OPML files.
 from defusedxml.ElementTree import ParseError
 from defusedxml.ElementTree import parse as parse_xml
 from pydantic import BaseModel, Field
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.decorators import api_tool
 from crewai_custom_tools.core.results import err, ok
 

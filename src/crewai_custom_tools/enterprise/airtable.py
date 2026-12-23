@@ -6,9 +6,9 @@ import urllib.parse
 from typing import Any
 
 import requests
-from crewai.tools import BaseTool
 from pydantic import BaseModel
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.decorators import api_tool
 from crewai_custom_tools.core.results import err, ok
 from crewai_custom_tools.models.airtable_models import (

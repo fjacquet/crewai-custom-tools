@@ -5,10 +5,10 @@ Tool for fetching Yahoo Finance News.
 import datetime
 
 import yfinance as yf
-from crewai.tools import BaseTool
 from pydantic import BaseModel, Field
 
 from crewai_custom_tools.config.cache import get_cache_manager
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.decorators import api_tool
 from crewai_custom_tools.core.results import ok
 

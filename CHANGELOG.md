@@ -4,6 +4,21 @@ All notable changes to the `crewai-custom-tools` project will be documented in t
 
 ---
 
+## [0.33.0] - 2026-12-23 — CrewAI facultatif
+
+### Changed
+
+- **CrewAI n'est plus une dépendance obligatoire.** Les outils n'en utilisent que `BaseTool` :
+  `core/base_tool.py` fournit la classe de CrewAI quand il est installé, un remplaçant minimal
+  sinon. Un projet qui déclare déjà `crewai` (epic_news, genecrew, osint-tools) reçoit la même
+  classe qu'avant et n'a rien à changer. Extra `[crewai]` pour une installation isolée. ADR 0006.
+- **Le serveur MCP demande l'extra `[mcp]`** : `mcp` arrivait jusqu'ici par CrewAI. Un projet qui
+  a CrewAI l'a toujours.
+
+### Added
+
+- Job CI `test-sans-crewai` : la suite passe sans CrewAI ni `mcp`.
+
 ## [0.32.4] - 2026-12-07
 
 ### Security

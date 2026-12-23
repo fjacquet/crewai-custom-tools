@@ -14,11 +14,11 @@ import logging
 import re
 from typing import Any
 
-from crewai.tools import BaseTool
 from mcp.server.mcpserver import MCPServer
 from pydantic import BaseModel
 
 import crewai_custom_tools as _pkg
+from crewai_custom_tools.core.base_tool import BaseTool
 
 logger = logging.getLogger("crewai_custom_tools.mcp_server")
 

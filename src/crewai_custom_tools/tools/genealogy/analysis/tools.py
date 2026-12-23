@@ -6,9 +6,9 @@ return structured anomalies. Read-only by design — no write tool may exist her
 
 import logging
 
-from crewai.tools import BaseTool
 from pydantic import BaseModel, Field
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.decorators import api_tool
 from crewai_custom_tools.core.results import err, ok
 from crewai_custom_tools.tools.genealogy.analysis.duplicates import find_duplicates
