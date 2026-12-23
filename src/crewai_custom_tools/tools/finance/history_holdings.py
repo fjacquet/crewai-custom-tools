@@ -7,9 +7,9 @@ from typing import Any
 
 import pandas as pd
 import yfinance as yf
-from crewai.tools import BaseTool
 from pydantic import BaseModel
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.decorators import api_tool
 from crewai_custom_tools.core.results import ok
 from crewai_custom_tools.models.finance_models import (

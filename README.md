@@ -79,8 +79,10 @@ cd crewai-custom-tools
 uv pip install -e ".[dev]"
 
 # Run the local FastMCP stdio server
-uv run crewai-custom-tools-mcp
+uv run --extra mcp crewai-custom-tools-mcp
 ```
+
+CrewAI is optional: tools use its `BaseTool` when it is installed and a minimal stand-in otherwise (`tool._run(...)` / `tool.run(...)`). Extras: `[crewai]` to install it along, `[mcp]` for the MCP server.
 
 Import and invoke tools directly from your python scripts with zero boilerplate:
 

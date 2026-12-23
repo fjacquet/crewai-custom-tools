@@ -4,9 +4,8 @@ import asyncio
 import json
 import re
 
-from crewai.tools import BaseTool
-
 import crewai_custom_tools as pkg
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.mcp_server import REGISTERED, SKIPPED, _mcp_name, mcp
 
 

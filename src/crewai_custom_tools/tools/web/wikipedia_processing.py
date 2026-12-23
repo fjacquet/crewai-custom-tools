@@ -8,9 +8,9 @@ import json
 from enum import StrEnum
 from typing import Any, Optional
 
-from crewai.tools import BaseTool
 from pydantic import BaseModel, Field
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.results import err, ok
 from crewai_custom_tools.tools.web.wikipedia import ArticleAction, WikipediaArticleTool
 

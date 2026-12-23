@@ -36,9 +36,9 @@ import logging
 from datetime import datetime
 from typing import Any, Literal
 
-from crewai.tools import BaseTool
 from pydantic import BaseModel
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.results import err, ok
 from crewai_custom_tools.models.analytics_models import APlusScore, APlusScoringInput
 from crewai_custom_tools.tools.analytics.grading import score_to_grade

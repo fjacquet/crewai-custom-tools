@@ -20,7 +20,7 @@ uv run pytest tests/test_osint_tools.py::test_github_search_success   # Single t
 # Bare `python` is NOT on PATH locally — use `uv run` (or .venv/bin/python).
 # CI can use `python -m pytest -v` because it installs with `uv pip install --system`.
 
-uv run crewai-custom-tools-mcp         # Launch the FastMCP stdio server
+uv run --extra mcp crewai-custom-tools-mcp   # Launch the FastMCP stdio server
 mkdocs build --strict                  # Build docs site into site/ (also mkdocs serve)
                                        # CI uses --strict: a file under docs/ that is missing
                                        # from the mkdocs.yml nav fails the build.
@@ -35,10 +35,10 @@ Ruff runs in CI as its own `lint` job (`ruff check src tests scripts`, must be c
 ## Architecture
 
 ### Universal Monolith packaging (ADR-0002)
-All runtime dependencies live in the single `dependencies` block of `pyproject.toml` — there are **no optional extras** for features (only `[dev]`). Any of the 119 tools must import and run out of the box with zero `ModuleNotFoundError`. When adding a dependency, prefer pure-Python libraries and avoid C-compiled ones (e.g. no `ta-lib`/`quantlib`) so installs work in minimal Docker containers. Implement quantitative calculations with pandas/numpy fallbacks rather than C extensions.
+All runtime dependencies live in the single `dependencies` block of `pyproject.toml` — there are **no optional extras** for features. Two extras exist besides `[dev]` (ADR-0006): `[crewai]` and `[mcp]` (MCP server only). Never import `crewai` in a tool: take `BaseTool` from `core/base_tool.py`. Any of the 119 tools must import and run out of the box with zero `ModuleNotFoundError`. When adding a dependency, prefer pure-Python libraries and avoid C-compiled ones (e.g. no `ta-lib`/`quantlib`) so installs work in minimal Docker containers. Implement quantitative calculations with pandas/numpy fallbacks rather than C extensions.
 
 ### Tool anatomy (the pattern every tool follows)
-Each tool is a `crewai.tools.BaseTool` subclass paired with a Pydantic `BaseModel` input schema:
+Each tool is a `core.base_tool.BaseTool` subclass (CrewAI's class when installed) paired with a Pydantic `BaseModel` input schema:
 - Class attrs: `name`, `description`, `args_schema` (points to the input model).
 - Logic lives in `_run(self, ...)` and **always returns the `ToolResult` envelope as a JSON string** via `ok(data)` / `err("msg")` from `core/results.py` — shape `{"success", "data", "error"}`. Never raise to the agent; a failure is `err(...)` (or is caught by `@api_tool`). This uniform contract is what lets a caller tell a real failure from an empty-but-successful result. An empty-but-valid result (no news, no matches) is `ok(...)` with empty data, **not** `err`.
 - Cross-cutting infrastructure:

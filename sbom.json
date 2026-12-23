@@ -1,16 +1,16 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:004a8674-feff-4a86-8981-78243ffb3fff",
+  "serialNumber": "urn:uuid:2d50582e-ae5a-4dba-adf8-d5c87dbe6a74",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-07-22T09:24:31.539071+00:00",
+    "timestamp": "2026-12-23T15:04:13.796391+00:00",
     "component": {
       "name": "crewai-custom-tools",
-      "version": "0.28.0",
+      "version": "0.33.0",
       "type": "library",
-      "bom-ref": "pkg:pypi/crewai-custom-tools@0.28.0",
-      "description": "Centralized, resilient tools for CrewAI multi-agent systems",
+      "bom-ref": "pkg:pypi/crewai-custom-tools@0.33.0",
+      "description": "Centralized, resilient tools for CrewAI multi-agent systems, usable without CrewAI",
       "licenses": [
         {
           "license": {
@@ -21,13 +21,6 @@
     }
   },
   "components": [
-    {
-      "name": "crewai",
-      "version": "1.15.4",
-      "type": "library",
-      "purl": "pkg:pypi/crewai@1.15.4",
-      "bom-ref": "pkg:pypi/crewai@1.15.4"
-    },
     {
       "name": "pydantic",
       "version": "2.12.5",
@@ -65,52 +58,52 @@
     },
     {
       "name": "yfinance",
-      "version": "1.5.1",
+      "version": "1.8.0",
       "type": "library",
-      "purl": "pkg:pypi/yfinance@1.5.1",
-      "bom-ref": "pkg:pypi/yfinance@1.5.1"
+      "purl": "pkg:pypi/yfinance@1.8.0",
+      "bom-ref": "pkg:pypi/yfinance@1.8.0"
     },
     {
       "name": "numpy",
-      "version": "2.5.1",
+      "version": "2.5.5",
       "type": "library",
-      "purl": "pkg:pypi/numpy@2.5.1",
-      "bom-ref": "pkg:pypi/numpy@2.5.1"
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "bom-ref": "pkg:pypi/numpy@2.5.5"
     },
     {
       "name": "pandas",
-      "version": "3.0.3",
+      "version": "3.1.2",
       "type": "library",
-      "purl": "pkg:pypi/pandas@3.0.3",
-      "bom-ref": "pkg:pypi/pandas@3.0.3"
+      "purl": "pkg:pypi/pandas@3.1.2",
+      "bom-ref": "pkg:pypi/pandas@3.1.2"
     },
     {
       "name": "pygithub",
-      "version": "2.9.1",
+      "version": "2.11.0",
       "type": "library",
-      "purl": "pkg:pypi/pygithub@2.9.1",
-      "bom-ref": "pkg:pypi/pygithub@2.9.1"
+      "purl": "pkg:pypi/pygithub@2.11.0",
+      "bom-ref": "pkg:pypi/pygithub@2.11.0"
     },
     {
       "name": "whodap",
-      "version": "0.1.16",
+      "version": "0.2.1",
       "type": "library",
-      "purl": "pkg:pypi/whodap@0.1.16",
-      "bom-ref": "pkg:pypi/whodap@0.1.16"
+      "purl": "pkg:pypi/whodap@0.2.1",
+      "bom-ref": "pkg:pypi/whodap@0.2.1"
     },
     {
       "name": "feedparser",
-      "version": "6.0.12",
+      "version": "6.0.14",
       "type": "library",
-      "purl": "pkg:pypi/feedparser@6.0.12",
-      "bom-ref": "pkg:pypi/feedparser@6.0.12"
+      "purl": "pkg:pypi/feedparser@6.0.14",
+      "bom-ref": "pkg:pypi/feedparser@6.0.14"
     },
     {
       "name": "todoist-api-python",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "type": "library",
-      "purl": "pkg:pypi/todoist-api-python@4.0.0",
-      "bom-ref": "pkg:pypi/todoist-api-python@4.0.0"
+      "purl": "pkg:pypi/todoist-api-python@4.0.1",
+      "bom-ref": "pkg:pypi/todoist-api-python@4.0.1"
     },
     {
       "name": "holehe",
@@ -128,10 +121,10 @@
     },
     {
       "name": "tldextract",
-      "version": "5.3.1",
+      "version": "5.4.0",
       "type": "library",
-      "purl": "pkg:pypi/tldextract@5.3.1",
-      "bom-ref": "pkg:pypi/tldextract@5.3.1"
+      "purl": "pkg:pypi/tldextract@5.4.0",
+      "bom-ref": "pkg:pypi/tldextract@5.4.0"
     },
     {
       "name": "vadersentiment",
@@ -142,10 +135,10 @@
     },
     {
       "name": "python-dateutil",
-      "version": "2.9.0.post0",
+      "version": "4.0.0",
       "type": "library",
-      "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
-      "bom-ref": "pkg:pypi/python-dateutil@2.9.0.post0"
+      "purl": "pkg:pypi/python-dateutil@4.0.0",
+      "bom-ref": "pkg:pypi/python-dateutil@4.0.0"
     }
   ]
 }

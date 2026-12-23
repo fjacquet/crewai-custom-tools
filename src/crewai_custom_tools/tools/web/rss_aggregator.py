@@ -14,10 +14,10 @@ from pathlib import Path
 from typing import Any, ClassVar
 
 import feedparser
-from crewai.tools import BaseTool
 from dateutil import parser as date_parser
 from pydantic import BaseModel, Field, PrivateAttr
 
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.results import err, ok
 from crewai_custom_tools.tools.web.rss import OpmlParserTool, RssFeedParserTool
 from crewai_custom_tools.tools.web.rss_models import Article, FeedWithArticles, RssFeeds

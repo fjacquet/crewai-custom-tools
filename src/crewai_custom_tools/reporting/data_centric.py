@@ -5,8 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Any
 
-from crewai.tools import BaseTool
-
+from crewai_custom_tools.core.base_tool import BaseTool
 from crewai_custom_tools.core.results import err, ok
 from crewai_custom_tools.models.data_metrics import (
     KPI,

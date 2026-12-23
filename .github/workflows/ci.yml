@@ -76,3 +76,29 @@ jobs:
       - name: Run Tests
         run: |
           python -m pytest -v
+
+  test-sans-crewai:
+    # CrewAI et mcp sont facultatifs (ADR 0006) : un import direct dans un outil casse ici.
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install uv
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.local/bin" >> $GITHUB_PATH
+
+      - name: Install Package without CrewAI
+        run: |
+          uv pip install --system -e . pytest pytest-mock pytest-asyncio
+
+      - name: Run Tests
+        run: |
+          python -c "import importlib.util as u; assert u.find_spec('crewai') is None"
+          python -m pytest -v --ignore tests/test_export_surface.py --ignore tests/test_mcp_server.py
