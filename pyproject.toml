@@ -52,14 +52,10 @@ packages = ["src/crewai_custom_tools"]
 artifacts = ["src/crewai_custom_tools/tools/genealogy/data/*.csv"]
 
 [tool.uv]
-# crewai pins json-repair~=0.25.2, which is vulnerable to GHSA-xf7x-x43h-rpqh
-# (unbounded CPU DoS via circular $ref, only reachable through the schema=
-# kwarg). crewai only calls the plain repair_json(text) form, never schema=,
-# so forcing the patched version is safe.
-override-dependencies = [
-    "json-repair>=0.60.1",
-    "mcp>=2.0",  # crewai pins mcp~=1.28.1; GHSA-84m7-p3x7-pcfv fixed in 1.30.0, server code targets v2
-]
+# crewai pins mcp<2 (1.15.54), our server code targets v2. Without this override uv
+# can only satisfy crewai+mcp with a crewai pre-release (checked 2026-12-25).
+# Known limit: crewai's HTTP MCP client imports a v1-only name; nothing here uses it.
+override-dependencies = ["mcp>=2.0"]
 
 [project.scripts]
 crewai-custom-tools-mcp = "crewai_custom_tools.mcp_server:run"
