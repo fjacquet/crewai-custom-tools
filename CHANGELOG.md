@@ -4,6 +4,12 @@ All notable changes to the `crewai-custom-tools` project will be documented in t
 
 ---
 
+## [0.34.0] - 2026-12-30 — Override mcp retiré
+
+### Changed
+
+- L’override uv `mcp>=2.0` est retiré : crewai 1.15.56 ne dépend plus de `mcp`. `uv.lock` rafraîchi.
+
 ## [0.33.2] - 2026-12-23 — Exceptions chromadb retirées
 
 ### Security
